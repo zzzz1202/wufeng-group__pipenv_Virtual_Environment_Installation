@@ -14,11 +14,6 @@ $schema: Dialog
     - 姓名: 吴枫
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
   内容:   
-  - 云桌面上传:
-      云桌面id: #选取后修改，需要与main.yaml文件里的id保持一致
-      文件名: 代码运行文件 #根据情况修改文件名称 
-      #注意：此名称即为上传后的文件夹名称，需要与步骤截图一一对应，打包时注意不要带文件夹打包
-      链接: https://res.pandateacher.com/NTPQH81Q1677221265634.zip #记得替换
   - 发言:
       谁: 吴枫
       说:
