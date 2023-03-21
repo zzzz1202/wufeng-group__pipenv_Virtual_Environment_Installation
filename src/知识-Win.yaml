@@ -1,7 +1,7 @@
 $schema: Dialog
 
 对话:
-  标题: #标题替换
+  标题: pipenv 虚拟环境安装
   人物列表:
     - 姓名: 吴枫
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
